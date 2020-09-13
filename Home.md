@@ -1,3 +1,6 @@
+#Speedtest
+https://speedtest.unitymedia.de/#speedtest_start
+
 #DECT
 https://www.ip-phone-forum.de/threads/gigaset-mobilteil-wie-alte-basisstationen-l%C3%B6schen.302852/
 
